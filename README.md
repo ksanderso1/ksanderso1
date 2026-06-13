@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🔭 I’m currently working on setting up a Galaxy Zoo project for the High Latitude Wide Area Survey of the Nancy Grace Roman Space Telescope
+- 🌱 I’m currently learning how to create multi-filter cutouts to generate three color composite images of galaxies detected by Roman
+- 📫 How to reach me: ksanderso1@haverford.edu
+- 😄 Pronouns: she/her
